@@ -149,6 +149,26 @@
             font-size: 14px;
         }
 
+        .support-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .support-logos img {
+            box-sizing: border-box;
+            width: 260px;
+            max-width: 100%;
+            height: 130px;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #fff;
+            padding: 10px;
+            border: 1px solid #dbe7ff;
+        }
+
         .contacts {
             padding: 20px;
             border-radius: 8px;
@@ -440,11 +460,15 @@
             <figcaption>Фото процесса прохождения испытаний</figcaption>
         </figure>
 
-        <p>
-            Проект реализован при поддержке Фонда содействия инновациям в рамках программы «Студенческий стартап» мероприятия «Платформа университетского технологического предпринимательства» федерального проекта «Технологии»
-        </p>
-
-        <img src="platform.png" alt="Платформа НТИ" style="max-width: 260px; height: auto; display: block; margin: 12px auto 22px; border-radius: 12px; background: #fff; padding: 10px; border: 1px solid #dbe7ff;">
+        <div class="official-note">
+            <p>
+                Проект реализован при поддержке Фонда содействия инновациям в рамках программы «Студенческий стартап» мероприятия «Платформа университетского технологического предпринимательства» федерального проекта «Технологии»
+            </p>
+            <div class="support-logos">
+                <img src="fond.png" alt="Фонд содействия инновациям">
+                <img src="platform.png" alt="Платформа НТИ">
+            </div>
+        </div>
     </div>
 </section>
 
